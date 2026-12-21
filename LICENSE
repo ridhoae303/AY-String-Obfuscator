@@ -2,9 +2,9 @@ AY STRING OBFUSCATOR ATTRIBUTION LICENSE
 
 Copyright (c) 2026 ridhoae303
 
-This is a custom license. It is not an OSI-approved open-source license.
-It grants the permissions below without requiring a separate request or fee,
-provided that you follow the attribution and use restrictions.
+This license explains the terms for using, modifying, and distributing AY String
+Obfuscator. You may do so without requesting separate permission or paying a
+fee, provided that you follow the conditions below.
 
 1. DEFINITIONS
 
@@ -18,111 +18,111 @@ standalone product.
 
 2. PERMISSION TO USE AND DISTRIBUTE
 
-ridhoae303 grants you a worldwide, non-exclusive, royalty-free license to:
+ridhoae303 grants you a worldwide, non-exclusive, royalty-free permission to:
 
 (a) use, compile, copy, and modify the Library;
-(b) integrate the Library, in whole or in part, into your own software;
-(c) distribute, publish, and commercially or non-commercially monetize
-    Applications that include or use the Library; and
+(b) include the Library, in whole or in part, in your own software;
+(c) distribute and monetize Applications that include or use the Library,
+    whether those Applications are commercial or non-commercial; and
 (d) share copies or modified versions of the Library itself free of charge,
-    provided that you retain the notices required by Section 3 and include
-    this License.
+    provided that you follow Section 3 and include this License.
 
 You may distribute Applications as source code or binaries. Applications may
-be free, paid, ad-supported, subscription-based, or otherwise commercial.
-You do not need to publish your Application's source code or obtain separate
-permission from ridhoae303 merely because your Application uses this Library.
+be free, paid, ad-supported, subscription-based, or otherwise commercial. You
+do not have to publish your Application's source code or request separate
+permission from ridhoae303 simply because your Application uses the Library.
 No royalty or usage fee is owed to ridhoae303 under this License.
 
-3. ATTRIBUTION MUST BE PRESERVED
+3. KEEP THE ORIGINAL ATTRIBUTION
 
-You must not remove, obscure, or misrepresent the original author or copyright
+Do not remove, hide, or misrepresent the original author or copyright
 information.
 
-When redistributing the Library or a modified version of it, you must:
+When you redistribute the Library or a modified version of it, you must:
 
-(a) retain the original author and copyright notices in the source files;
+(a) keep the original author and copyright notices in the source files;
 (b) include a copy of this License; and
-(c) clearly identify ridhoae303 as the original creator of the original
-    Library. You may identify yourself as the author of your own changes, but
-    not as the creator of the original Library.
+(c) identify ridhoae303 as the original creator of the Library. You may credit
+    yourself for your own changes, but you must not claim to have created the
+    original Library.
 
-When distributing an Application in binary form without the Library's source
+When you distribute an Application in binary form without the Library's source
 code, include the following credit in the Application's third-party notices,
-open-source acknowledgements, About page, or accompanying documentation:
+acknowledgements, About page, or accompanying documentation:
 
     AY String Obfuscator by ridhoae303
     https://github.com/ridhoae303
 
-The credit does not have to appear on the Application's main screen and does
-not imply that ridhoae303 endorses or is affiliated with your Application.
+The credit does not have to appear on the Application's main screen. It also
+does not mean that ridhoae303 endorses or is affiliated with your Application.
 
-4. PROHIBITED CONDUCT
+4. RESTRICTIONS
 
 You must not:
 
 (a) sell, rent, lease, or offer the Library itself as a standalone product,
-    paid source package, or paid component whose principal purpose is to
-    provide access to the Library;
-(b) charge another person specifically for a copy of the Library or for the
-    right to access the Library itself;
-(c) remove or alter the original author, copyright, attribution, or license
+    paid source package, or paid component whose main purpose is to provide
+    access to the Library;
+(b) charge someone specifically for a copy of the Library or for access to
+    the Library itself;
+(c) remove or change the original author, copyright, attribution, or license
     notices;
-(d) claim or imply that you created, originally authored, or own the
-    original Library, or present it as your own work;
+(d) claim or imply that you created, originally authored, or own the original
+    Library, or present it as your own work;
 (e) present a modified version as an official release by ridhoae303; or
 (f) use the name, handle, or branding of ridhoae303 to suggest endorsement,
     sponsorship, or affiliation without written approval.
 
-For clarity, Section 4(a) and 4(b) do NOT prohibit selling, licensing,
-subscription-distributing, or otherwise monetizing an Application that merely
-includes or uses the Library as a component, as permitted by Section 2.
+These restrictions do not prevent you from selling, licensing, or otherwise
+monetizing an Application that includes or uses the Library as one component.
+That use is permitted under Section 2.
 
 5. MODIFICATIONS AND REDISTRIBUTION
 
 You may modify the Library for your own projects. You may also share the
-Library or your modified version free of charge, as long as the attribution
-and license requirements in Section 3 are followed. Your modifications do
-not make you the original author or owner of the parts created by ridhoae303.
+Library or your modified version free of charge, provided that you follow the
+attribution and license requirements in Section 3.
 
-This License does not require you to disclose the source code of an
-Application that uses the Library. It applies to the Library and copies or
-derivative versions of the Library itself, not to your independent
-Application as a whole.
+Making changes to the Library does not make you the original author or owner
+of the parts created by ridhoae303.
 
-6. PERFORMANCE AND USE AT YOUR OWN RISK
+You do not have to disclose the source code of an Application that uses the
+Library. This License applies to the Library and copies or derivative versions
+of the Library itself, not to your independent Application as a whole.
+
+6. PERFORMANCE AND USE
 
 The Library performs compile-time transformations and runtime work when an
-obfuscated string is accessed. Applying obfuscation to every string, or using
-it excessively in performance-sensitive code, may increase binary size,
-CPU usage, memory usage, execution time, or application overhead.
+obfuscated string is accessed. Obfuscating every string, or using the Library
+excessively in performance-sensitive code, may increase binary size, CPU or
+memory usage, execution time, and overall application overhead.
 
-You are responsible for choosing which strings to obfuscate, integrating the
+You are responsible for deciding which strings to obfuscate, integrating the
 Library correctly, and testing and benchmarking your Application on its
-target devices. The author, ridhoae303, is not responsible for performance
-regressions, increased application size, excessive resource usage, crashes,
-compatibility problems, or other issues caused by how you choose to use,
-integrate, or modify the Library, to the maximum extent permitted by law.
+intended devices. To the maximum extent permitted by law, ridhoae303 is not
+responsible for performance regressions, increased application size,
+excessive resource usage, crashes, compatibility problems, or other issues
+caused by your use, integration, or modification of the Library.
 
-The Library is an obfuscation utility, not a guarantee of confidentiality or
-security. Do not treat it as a substitute for proper secret management or
-standard cryptographic protection.
+The Library is an obfuscation utility. It does not guarantee confidentiality
+or security and is not a substitute for proper secret management or standard
+cryptographic protection.
 
 7. NO WARRANTY
 
 THE LIBRARY IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF
-ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WARRANTIES OF
+ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY. THIS INCLUDES WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
-NON-INFRINGEMENT. YOU ARE RESPONSIBLE FOR EVALUATING AND TESTING IT BEFORE
-DEPLOYMENT.
+NON-INFRINGEMENT. YOU ARE RESPONSIBLE FOR EVALUATING AND TESTING THE LIBRARY
+BEFORE DEPLOYMENT.
 
 8. LIMITATION OF LIABILITY
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, RIDHOAE303 SHALL NOT BE
-LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR
-PUNITIVE DAMAGES, OR FOR LOSS OF DATA, PROFITS, REVENUE, BUSINESS, GOODWILL,
-OR FOR APPLICATION PERFORMANCE, SIZE, OR COMPATIBILITY ISSUES ARISING OUT OF
-OR RELATED TO THE LIBRARY OR THIS LICENSE.
+LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR
+PUNITIVE DAMAGES, OR FOR LOSS OF DATA, PROFITS, REVENUE, BUSINESS, OR GOODWILL.
+RIDHOAE303 SHALL ALSO NOT BE LIABLE FOR APPLICATION PERFORMANCE, SIZE, OR
+COMPATIBILITY ISSUES ARISING OUT OF OR RELATED TO THE LIBRARY OR THIS LICENSE.
 
 9. TERMINATION
 
@@ -134,8 +134,8 @@ remain unaffected.
 10. GENERAL TERMS
 
 This License does not transfer ownership of the Library, its copyright, or
-ridhoae303's name or branding to you. Any provision found unenforceable shall
-be limited only to the extent necessary, and the remaining provisions shall
-continue to apply to the extent permitted by law.
+the name or branding of ridhoae303 to you. If a provision is found
+unenforceable, it will be limited only as much as necessary, and the remaining
+provisions will continue to apply to the extent permitted by law.
 
 END OF LICENSE
